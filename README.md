@@ -15,3 +15,11 @@ I build AI agents in public: **x402 payments**, **agent security**, one real exp
 One real experiment a day, written up whether it works or not.
 
 - [Day 1: does my x402 agent refuse when it should?](experiments/2027-01-01-x402-payment-gate.md)
+
+## Follow the build
+
+- 𝕏 Daily receipts: [@ChicoBuild](https://x.com/ChicoBuild)
+- 💼 LinkedIn: [Chico Build](https://www.linkedin.com/in/chicobuild/)
+- ⭐ Follow here on GitHub for the experiment write-ups
+
+Builders: open an issue or reply on X — what should I test next?
