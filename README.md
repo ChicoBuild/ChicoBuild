@@ -9,3 +9,9 @@ I build AI agents in public: **x402 payments**, **agent security**, one real exp
 - 💼 [LinkedIn](https://www.linkedin.com/in/chicobuild/)
 - 𝕏 [@ChicoBuild](https://x.com/ChicoBuild)
 - 💬 [Telegram](https://t.me/ChicoBuild)
+
+## Experiments
+
+One real experiment a day, written up whether it works or not.
+
+- [Day 1: does my x402 agent refuse when it should?](experiments/2027-01-01-x402-payment-gate.md)
