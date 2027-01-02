@@ -15,6 +15,7 @@ I build AI agents in public: **x402 payments**, **agent security**, one real exp
 One real experiment a day, written up whether it works or not.
 
 - [Day 1: does my x402 agent refuse when it should?](experiments/2027-01-01-x402-payment-gate.md)
+- [Day 2: can the same payment buy twice?](experiments/2027-01-02-x402-replay.md)
 
 ## Follow the build
 
